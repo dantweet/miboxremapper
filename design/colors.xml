@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superfícies -->
+    <color name="surface_bg">#0E1116</color>
+    <color name="surface_1">#161A22</color>
+    <color name="surface_2">#212735</color>
+    <color name="surface_3">#2C3345</color>
+    <color name="outline">#3A4256</color>
+    <color name="card_stroke">#262C3A</color>
+    <color name="card_within_focus">#1A2030</color>
+    <!-- Texto -->
+    <color name="text_primary">#F3F5F9</color>
+    <color name="text_secondary">#AAB2C5</color>
+    <color name="text_disabled">#6E7689</color>
+    <!-- Destaque (única cor de ação) -->
+    <color name="accent">#8C9EFF</color>
+    <color name="accent_hi">#B9C4FF</color>
+    <color name="accent_tint">#232B57</color>
+    <color name="accent_stroke">#3A4690</color>
+    <color name="on_accent">#0D1233</color>
+    <!-- Foco -->
+    <color name="focus_ring">#FFFFFF</color>
+    <color name="focus_halo">#618C9EFF</color>
+    <!-- Semânticas -->
+    <color name="ok">#4ADE80</color>
+    <color name="ok_tint">#12301F</color>
+    <color name="ok_stroke">#245A38</color>
+    <color name="warn">#FBBF24</color>
+    <color name="error">#FF7A7A</color>
+    <color name="error_tint">#3A1618</color>
+    <color name="error_stroke">#7A2F33</color>
+    <!-- Desabilitado -->
+    <color name="disabled_bg">#1A1E27</color>
+    <color name="primary_disabled">#2A3040</color>
+    <color name="scrim">#9E000000</color>
+</resources>

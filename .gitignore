@@ -1,0 +1,40 @@
+# ── Segredos (NUNCA versionar) ───────────────────────────
+keystore.properties
+*.keystore
+*.jks
+local.properties
+
+# ── Build e cache do Gradle/Kotlin ───────────────────────
+build/
+.gradle/
+.kotlin/
+*.class
+*.log
+hs_err_pid*
+
+# ── IDE / editor ─────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+.cursor/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Sistema operacional ──────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Claude Code (config e memória locais) ────────────────
+.claude/
+
+# ── Material auxiliar não necessário para compilar ───────
+poc/
+# Export do projeto de design (mockups HTML + runtime React); ficam só os SVG/XML em design/
+design/*-project/
+
+# ── Artefatos de build (APK/AAB) ─────────────────────────
+*.apk
+*.aab
+artifacts/

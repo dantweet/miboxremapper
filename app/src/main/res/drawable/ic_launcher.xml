@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone do app (design/ic_launcher.svg). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M22,0H74A22,22 0 0 1 96,22V74A22,22 0 0 1 74,96H22A22,22 0 0 1 0,74V22A22,22 0 0 1 22,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96"
+                android:type="linear">
+                <item android:color="#A9B6FF" android:offset="0" />
+                <item android:color="#6B7DF0" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#0D1233"
+        android:fillType="evenOdd"
+        android:pathData="M27,16H37A8,8 0 0 1 45,24V72A8,8 0 0 1 37,80H27A8,8 0 0 1 19,72V24A8,8 0 0 1 27,16Z M25.5,32a6.5,6.5 0 1 0 13,0a6.5,6.5 0 1 0 -13,0ZM29,52a3,3 0 1 0 6,0a3,3 0 1 0 -6,0ZM29,63a3,3 0 1 0 6,0a3,3 0 1 0 -6,0Z" />
+    <path
+        android:pathData="M49,35H61Q67,35 67,41V55"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,54L77,54L67,68Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+</vector>
